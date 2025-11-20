@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q/UxW+A79XQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mauri\\OneDrive\\Escritorio\\UPDS\\MDGExamenGrado\\Area2\\PRUEBA2\\SistemaReservas\\SistemaReservas\\SistemaReservas.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mauri\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0\\microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "C:\\Users\\mauri\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
